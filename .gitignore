@@ -42,3 +42,17 @@ next-env.d.ts
 
 # the websocket server
 ws-server
+
+# Local .terraform directories (provider binaries)
+**/.terraform/*
+
+# .tfstate files (including backups)
+*.tfstate
+*.tfstate.*
+
+# Saved plan files (can contain secrets)
+*tfplan*
+
+# Variable files
+*.tfvars
+*.tfvars.json
